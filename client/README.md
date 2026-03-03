@@ -315,7 +315,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Muhammed Noufal**
+**Asiya S**
 
 Built with ❤️ using MERN Stack + Python ML + Docker
 
